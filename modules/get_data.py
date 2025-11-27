@@ -41,3 +41,4 @@ def get_raw(file_list, destination_directory):
             print(f"Error downloading {filename}: {e}")
         except Exception as e:
             print(f"An unexpected error occurred for {filename}: {e}")
+
